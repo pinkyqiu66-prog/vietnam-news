@@ -1,0 +1,950 @@
+{
+  "scraped_at": "2026-12-19T05:38:15.754617",
+  "date": "19/12/2026",
+  "general": [
+    {
+      "title": "Tổng Bí thư, Chủ tịch nước: Việt Nam kiên định mục tiêu tăng trưởng 2 con số",
+      "url": "https://baodautu.vn/tong-bi-thu-chu-tich-nuoc-viet-nam-kien-dinh-muc-tieu-tang-truong-2-con-so-d608008.html",
+      "source": "Báo Đầu Tư",
+      "is_drone": false,
+      "title_zh": "Tổng Bí thư, Chủ tịch nước: Việt Nam kiên định mục tiêu tăng trưởng 2 con số"
+    },
+    {
+      "title": "Việt Nam sẵn sàng đóng góp cho hòa bình, ổn định khu vực",
+      "url": "https://baodautu.vn/viet-nam-san-sang-dong-gop-cho-hoa-binh-on-dinh-khu-vuc-d607376.html",
+      "source": "Báo Đầu Tư",
+      "is_drone": false,
+      "title_zh": "Việt Nam sẵn sàng đóng góp cho hòa bình, ổn định khu vực"
+    },
+    {
+      "title": "Bứt phá tăng trưởng GRDP, tạo đà về đích",
+      "url": "https://baodautu.vn/but-pha-tang-truong-grdp-tao-da-ve-dich-d755919.html",
+      "source": "Báo Đầu Tư",
+      "is_drone": false,
+      "title_zh": "Bứt phá tăng trưởng GRDP, tạo đà về đích"
+    },
+    {
+      "title": "80 năm Toàn quốc kháng chiến: Sức mạnh đại đoàn kết từ \"Lời hịch non sông\"",
+      "url": "https://baodautu.vn/80-nam-toan-quoc-khang-chien-suc-manh-dai-doan-ket-tu-loi-hich-non-song-d760849.html",
+      "source": "Báo Đầu Tư",
+      "is_drone": false,
+      "title_zh": "80 năm Toàn quốc kháng chiến: Sức mạnh đại đoàn kết từ \"Lời hịch non sông\""
+    },
+    {
+      "title": "Lãi suất khó giảm, kênh đầu tư nào sẽ “lên ngôi” năm 2027?",
+      "url": "https://baodautu.vn/lai-suat-kho-giam-kenh-dau-tu-nao-se-len-ngoi-nam-2027-d760813.html",
+      "source": "Báo Đầu Tư",
+      "is_drone": false,
+      "title_zh": "Lãi suất khó giảm, kênh đầu tư nào sẽ “lên ngôi” năm 2027?"
+    },
+    {
+      "title": "Làn sóng đầu tư mới không dành cho mọi khu công nghiệp",
+      "url": "https://baodautu.vn/lan-song-dau-tu-moi-khong-danh-cho-moi-khu-cong-nghiep-d760188.html",
+      "source": "Báo Đầu Tư",
+      "is_drone": false,
+      "title_zh": "Làn sóng đầu tư mới không dành cho mọi khu công nghiệp"
+    },
+    {
+      "title": "Thương mại điện tử bước vào cuộc đua về chất",
+      "url": "https://baodautu.vn/thuong-mai-dien-tu-buoc-vao-cuoc-dua-ve-chat-d760052.html",
+      "source": "Báo Đầu Tư",
+      "is_drone": false,
+      "title_zh": "Thương mại điện tử bước vào cuộc đua về chất"
+    },
+    {
+      "title": "G20 và bài toán tăng trưởng của Việt Nam",
+      "url": "https://baodautu.vn/g20-va-bai-toan-tang-truong-cua-viet-nam-d760196.html",
+      "source": "Báo Đầu Tư",
+      "is_drone": false,
+      "title_zh": "G20 và bài toán tăng trưởng của Việt Nam"
+    },
+    {
+      "title": "Động lực mới thúc đẩy quan hệ thương mại, đầu tư Việt - Mỹ",
+      "url": "https://baodautu.vn/dong-luc-moi-thuc-day-quan-he-thuong-mai-dau-tu-viet---my-d760186.html",
+      "source": "Báo Đầu Tư",
+      "is_drone": false,
+      "title_zh": "Động lực mới thúc đẩy quan hệ thương mại, đầu tư Việt - Mỹ"
+    },
+    {
+      "title": "Sau bàn giao, làm thế nào để chủ đầu tư duy trì hiệu suất và bảo vệ giá trị tài sản trong dài hạn?",
+      "url": "https://baodautu.vn/sau-ban-giao-lam-the-nao-de-chu-dau-tu-duy-tri-hieu-suat-va-bao-ve-gia-tri-tai-san-trong-dai-han-d760739.html",
+      "source": "Báo Đầu Tư",
+      "is_drone": false,
+      "title_zh": "Sau bàn giao, làm thế nào để chủ đầu tư duy trì hiệu suất và bảo vệ giá trị tài sản trong dài hạn?"
+    },
+    {
+      "title": "Thủ tướng: Ngành tư pháp phải là \"chốt chặn\" về chất lượng thể chế",
+      "url": "https://baodautu.vn/thu-tuong-nganh-tu-phap-phai-la-chot-chan-ve-chat-luong-the-che-d760619.html",
+      "source": "Báo Đầu Tư",
+      "is_drone": false,
+      "title_zh": "Thủ tướng: Ngành tư pháp phải là \"chốt chặn\" về chất lượng thể chế"
+    },
+    {
+      "title": "Doanh nghiệp Việt Nam 2026: Trọng người tài - Kiến tạo giá trị",
+      "url": "https://baodautu.vn/doanh-nghiep-viet-nam-2026-trong-nguoi-tai---kien-tao-gia-tri-d760671.html",
+      "source": "Báo Đầu Tư",
+      "is_drone": false,
+      "title_zh": "Doanh nghiệp Việt Nam 2026: Trọng người tài - Kiến tạo giá trị"
+    },
+    {
+      "title": "Khẳng định vị thế Việt Nam, mở rộng hợp tác thương mại và công nghệ",
+      "url": "https://baodautu.vn/khang-dinh-vi-the-viet-nam-mo-rong-hop-tac-thuong-mai-va-cong-nghe-d760605.html",
+      "source": "Báo Đầu Tư",
+      "is_drone": false,
+      "title_zh": "Khẳng định vị thế Việt Nam, mở rộng hợp tác thương mại và công nghệ"
+    },
+    {
+      "title": "Chỉ thị của Ban Bí thư về việc tổ chức Tết Nguyên đán Đinh Mùi năm 2027",
+      "url": "https://baodautu.vn/chi-thi-cua-ban-bi-thu-ve-viec-to-chuc-tet-nguyen-dan-dinh-mui-nam-2027-d760989.html",
+      "source": "Báo Đầu Tư",
+      "is_drone": false,
+      "title_zh": "Chỉ thị của Ban Bí thư về việc tổ chức Tết Nguyên đán Đinh Mùi năm 2027"
+    },
+    {
+      "title": "Khi các doanh nghiệp trực tiếp “hiến kế” trên bàn nghị sự VBF 2026",
+      "url": "https://baodautu.vn/khi-cac-doanh-nghiep-truc-tiep-hien-ke-tren-ban-nghi-su-vbf-2026-d758823.html",
+      "source": "Báo Đầu Tư",
+      "is_drone": false,
+      "title_zh": "Khi các doanh nghiệp trực tiếp “hiến kế” trên bàn nghị sự VBF 2026"
+    },
+    {
+      "title": "Doanh nghiệp Việt và những giấc mơ lớn hơn sau 40 năm Đổi mới",
+      "url": "https://baodautu.vn/doanh-nghiep-viet-va-nhung-giac-mo-lon-hon-sau-40-nam-doi-moi-d760854.html",
+      "source": "Báo Đầu Tư",
+      "is_drone": false,
+      "title_zh": "Doanh nghiệp Việt và những giấc mơ lớn hơn sau 40 năm Đổi mới"
+    },
+    {
+      "title": "[Video] Kết nối dữ liệu tài chính, khơi thông nguồn lực tăng trưởng",
+      "url": "https://baodautu.vn/video-ket-noi-du-lieu-tai-chinh-khoi-thong-nguon-luc-tang-truong-v1120.html",
+      "source": "Báo Đầu Tư",
+      "is_drone": false,
+      "title_zh": "[Video] Kết nối dữ liệu tài chính, khơi thông nguồn lực tăng trưởng"
+    },
+    {
+      "title": "[Video] Nhận diện động lực tăng trưởng mới 2027",
+      "url": "https://baodautu.vn/video-nhan-dien-dong-luc-tang-truong-moi-2027-v1118.html",
+      "source": "Báo Đầu Tư",
+      "is_drone": false,
+      "title_zh": "[Video] Nhận diện động lực tăng trưởng mới 2027"
+    },
+    {
+      "title": "[Video] Đại biểu Quốc hội Phan Đức Hiếu: Số hóa tài chính càng nhanh càng tốt",
+      "url": "https://baodautu.vn/video-dai-bieu-quoc-hoi-phan-duc-hieu-so-hoa-tai-chinh-cang-nhanh-cang-tot-v1117.html",
+      "source": "Báo Đầu Tư",
+      "is_drone": false,
+      "title_zh": "[Video] Đại biểu Quốc hội Phan Đức Hiếu: Số hóa tài chính càng nhanh càng tốt"
+    },
+    {
+      "title": "[Talkshow] The Connected Edge: Khi 5G và AI định hình tương lai ngành y",
+      "url": "https://baodautu.vn/talkshow-the-connected-edge-khi-5g-va-ai-dinh-hinh-tuong-lai-nganh-y-v1116.html",
+      "source": "Báo Đầu Tư",
+      "is_drone": false,
+      "title_zh": "[Talkshow] The Connected Edge: Khi 5G và AI định hình tương lai ngành y"
+    },
+    {
+      "title": "Diễn văn của Tổng Bí thư, Chủ tịch nước Tô Lâm tại Lễ kỷ niệm 80 năm Ngày Toàn quốc kháng chiến",
+      "url": "https://baochinhphu.vn/dien-van-cua-tong-bi-thu-chu-tich-nuoc-to-lam-tai-le-ky-niem-80-nam-ngay-toan-quoc-khang-chien-102261219114941466.htm",
+      "source": "Bao Chinh Phu",
+      "is_drone": false,
+      "title_zh": "Diễn văn của Tổng Bí thư, Chủ tịch nước Tô Lâm tại Lễ kỷ niệm 80 năm Ngày Toàn quốc kháng chiến"
+    },
+    {
+      "title": "Các bài phát biểu của Thủ tướng",
+      "url": "https://baochinhphu.vn/cac-bai-phat-bieu-cua-thu-tuong.htm",
+      "source": "Bao Chinh Phu",
+      "is_drone": false,
+      "title_zh": "Các bài phát biểu của Thủ tướng"
+    },
+    {
+      "title": "Chỉ đạo, quyết định của Chính phủ - Thủ tướng Chính phủ",
+      "url": "https://baochinhphu.vn/chi-dao-quyet-dinh-cua-chinh-phu-thu-tuong-chinh-phu.htm",
+      "source": "Bao Chinh Phu",
+      "is_drone": false,
+      "title_zh": "Chỉ đạo, quyết định của Chính phủ - Thủ tướng Chính phủ"
+    },
+    {
+      "title": "Chỉ đạo, điều hành của Chính phủ, Thủ tướng Chính phủ nổi bật tuần 12-18/12/2026",
+      "url": "https://baochinhphu.vn/chi-dao-dieu-hanh-cua-chinh-phu-thu-tuong-chinh-phu-noi-bat-tuan-12-18-12-2026-102261218111542941.htm",
+      "source": "Bao Chinh Phu",
+      "is_drone": false,
+      "title_zh": "Chỉ đạo, điều hành của Chính phủ, Thủ tướng Chính phủ nổi bật tuần 12-18/12/2026"
+    },
+    {
+      "title": "Chính sách và cuộc sống",
+      "url": "https://baochinhphu.vn/chinh-sach-va-cuoc-song.htm",
+      "source": "Bao Chinh Phu",
+      "is_drone": false,
+      "title_zh": "Chính sách và cuộc sống"
+    },
+    {
+      "title": "Đề xuất bãi bỏ một số nghị định về quản lý hóa chất, chế phẩm diệt côn trùng, diệt khuẩn",
+      "url": "https://baochinhphu.vn/de-xuat-bai-bo-mot-so-nghi-dinh-ve-quan-ly-hoa-chat-che-pham-diet-con-trung-diet-khuan-102261218150421831.htm",
+      "source": "Bao Chinh Phu",
+      "is_drone": false,
+      "title_zh": "Đề xuất bãi bỏ một số nghị định về quản lý hóa chất, chế phẩm diệt côn trùng, diệt khuẩn"
+    },
+    {
+      "title": "Luận và Đàm",
+      "url": "https://baochinhphu.vn/luan-va-dam.htm",
+      "source": "Bao Chinh Phu",
+      "is_drone": false,
+      "title_zh": "Luận và Đàm"
+    },
+    {
+      "title": "Để Thành phố Hồ Chí Minh bứt phá: Thành phố chủ động, Trung ương đồng hành",
+      "url": "https://baochinhphu.vn/de-thanh-pho-ho-chi-minh-but-pha-thanh-pho-chu-dong-trung-uong-dong-hanh-102261012081735347.htm",
+      "source": "Bao Chinh Phu",
+      "is_drone": false,
+      "title_zh": "Để Thành phố Hồ Chí Minh bứt phá: Thành phố chủ động, Trung ương đồng hành"
+    },
+    {
+      "title": "Phát thanh toàn văn 'Lời kêu gọi toàn quốc kháng chiến'",
+      "url": "https://baochinhphu.vn/phat-thanh-toan-van-loi-keu-goi-toan-quoc-khang-chien-103261219085113942.htm",
+      "source": "Bao Chinh Phu",
+      "is_drone": false,
+      "title_zh": "Phát thanh toàn văn 'Lời kêu gọi toàn quốc kháng chiến'"
+    },
+    {
+      "title": "Tổng Bí thư, Chủ tịch nước Tô Lâm: 'Tinh thần Ngày 19/12 vẫn rất cần đồng hành để chúng ta tiếp tục vươn lên'",
+      "url": "https://baochinhphu.vn/tong-bi-thu-chu-tich-nuoc-to-lam-du-le-ky-niem-cap-quoc-gia-80-nam-ngay-toan-quoc-khang-chien-102261219113015091.htm",
+      "source": "Bao Chinh Phu",
+      "is_drone": false,
+      "title_zh": "Tổng Bí thư, Chủ tịch nước Tô Lâm: 'Tinh thần Ngày 19/12 vẫn rất cần đồng hành để chúng ta tiếp tục vươn lên'"
+    },
+    {
+      "title": "Sáng 19/12: Trọng thể tổ chức Lễ kỷ niệm cấp quốc gia 80 năm Ngày Toàn quốc kháng chiến",
+      "url": "https://baochinhphu.vn/sang-19-12-to-chuc-le-ky-niem-cap-quoc-gia-80-nam-ngay-toan-quoc-khang-chien-102261218190440442.htm",
+      "source": "Bao Chinh Phu",
+      "is_drone": false,
+      "title_zh": "Sáng 19/12: Trọng thể tổ chức Lễ kỷ niệm cấp quốc gia 80 năm Ngày Toàn quốc kháng chiến"
+    },
+    {
+      "title": "Chùm ảnh: Lãnh đạo Đảng, Nhà nước viếng Chủ tịch Hồ Chí Minh nhân kỷ niệm 80 năm Ngày Toàn quốc kháng chiến",
+      "url": "https://baochinhphu.vn/chum-anh-lanh-dao-dang-nha-nuoc-vieng-chu-tich-ho-chi-minh-nhan-ky-niem-80-nam-ngay-toan-quoc-khang-chien-1022612180854111.htm",
+      "source": "Bao Chinh Phu",
+      "is_drone": false,
+      "title_zh": "Chùm ảnh: Lãnh đạo Đảng, Nhà nước viếng Chủ tịch Hồ Chí Minh nhân kỷ niệm 80 năm Ngày Toàn quốc kháng chiến"
+    },
+    {
+      "title": "Đồng chí Lê Minh Hưng: Phấn đấu hoàn thành toàn diện, đạt kết quả cao nhất các chỉ tiêu, nhiệm vụ năm 2027",
+      "url": "https://baochinhphu.vn/dong-chi-le-minh-hung-phan-dau-hoan-thanh-toan-dien-dat-ket-qua-cao-nhat-cac-chi-tieu-nhiem-vu-nam-2027-102261218175609068.htm",
+      "source": "Bao Chinh Phu",
+      "is_drone": false,
+      "title_zh": "Đồng chí Lê Minh Hưng: Phấn đấu hoàn thành toàn diện, đạt kết quả cao nhất các chỉ tiêu, nhiệm vụ năm 2027"
+    },
+    {
+      "title": "Khuyến khích Tập đoàn Taekwang (Hàn Quốc) mở rộng đầu tư, góp phần bảo đảm an ninh năng lượng",
+      "url": "https://baochinhphu.vn/khuyen-khich-taekwang-power-mo-rong-dau-tu-gop-phan-bao-dam-an-ninh-nang-luong-cua-viet-nam-102261218205509346.htm",
+      "source": "Bao Chinh Phu",
+      "is_drone": false,
+      "title_zh": "Khuyến khích Tập đoàn Taekwang (Hàn Quốc) mở rộng đầu tư, góp phần bảo đảm an ninh năng lượng"
+    },
+    {
+      "title": "Phó Thủ tướng Phạm Thị Thanh Trà dự lễ truy điệu, an táng 237 hài cốt liệt sĩ tại An Giang",
+      "url": "https://baochinhphu.vn/pho-thu-tuong-pham-thi-thanh-tra-du-le-truy-dieu-an-tang-237-hai-cot-liet-si-tai-an-giang-102261218090713101.htm",
+      "source": "Bao Chinh Phu",
+      "is_drone": false,
+      "title_zh": "Phó Thủ tướng Phạm Thị Thanh Trà dự lễ truy điệu, an táng 237 hài cốt liệt sĩ tại An Giang"
+    },
+    {
+      "title": "Chỉ thị của Ban Bí thư về việc tổ chức Tết Nguyên đán Đinh Mùi năm 2027",
+      "url": "https://baochinhphu.vn/chi-thi-cua-ban-bi-thu-ve-viec-to-chuc-tet-nguyen-dan-dinh-mui-nam-2027-10226121821184174.htm",
+      "source": "Bao Chinh Phu",
+      "is_drone": false,
+      "title_zh": "Chỉ thị của Ban Bí thư về việc tổ chức Tết Nguyên đán Đinh Mùi năm 2027"
+    },
+    {
+      "title": "Hơn 1,2 tỷ tấn hàng hóa qua cảng biển năm 2026, duy trì tăng trưởng hai con số",
+      "url": "https://baochinhphu.vn/hon-12-ty-tan-hang-hoa-qua-cang-bien-nam-2026-duy-tri-tang-truong-hai-con-so-102261218230501793.htm",
+      "source": "Bao Chinh Phu",
+      "is_drone": false,
+      "title_zh": "Hơn 1,2 tỷ tấn hàng hóa qua cảng biển năm 2026, duy trì tăng trưởng hai con số"
+    },
+    {
+      "title": "80 năm Ngày Toàn quốc kháng chiến: Phát huy tinh thần độc lập, tự chủ trong kỷ nguyên mới",
+      "url": "https://baochinhphu.vn/80-nam-ngay-toan-quoc-khang-chien-phat-huy-tinh-than-doc-lap-tu-chu-trong-ky-nguyen-moi-102261218112142575.htm",
+      "source": "Bao Chinh Phu",
+      "is_drone": false,
+      "title_zh": "80 năm Ngày Toàn quốc kháng chiến: Phát huy tinh thần độc lập, tự chủ trong kỷ nguyên mới"
+    },
+    {
+      "title": "Rà soát sửa đổi quy định xử phạt vi phạm giao thông đường bộ",
+      "url": "https://baochinhphu.vn/ra-soat-sua-doi-quy-dinh-xu-phat-vi-pham-giao-thong-duong-bo-102261218174522587.htm",
+      "source": "Bao Chinh Phu",
+      "is_drone": false,
+      "title_zh": "Rà soát sửa đổi quy định xử phạt vi phạm giao thông đường bộ"
+    },
+    {
+      "title": "Triển khai thi hành Luật sửa đổi 4 luật về thương mại và bảo vệ người tiêu dùng",
+      "url": "https://baochinhphu.vn/trien-khai-thi-hanh-luat-sua-doi-4-luat-ve-thuong-mai-va-bao-ve-nguoi-tieu-dung-102261218161011111.htm",
+      "source": "Bao Chinh Phu",
+      "is_drone": false,
+      "title_zh": "Triển khai thi hành Luật sửa đổi 4 luật về thương mại và bảo vệ người tiêu dùng"
+    },
+    {
+      "title": "Ngày đầu 4 tuyến đường quanh vòng xoay Dân Chủ thành một chiều, giao thông ra sao?",
+      "url": "https://tuoitre.vn/ngay-dau-4-tuyen-duong-quanh-vong-xoay-dan-chu-thanh-mot-chieu-giao-thong-ra-sao-10026121911053893.htm",
+      "source": "Tuoi Tre",
+      "is_drone": false,
+      "title_zh": "Ngày đầu 4 tuyến đường quanh vòng xoay Dân Chủ thành một chiều, giao thông ra sao?"
+    },
+    {
+      "title": "Bắt Giám đốc Công ty bất động sản Sài Gòn House",
+      "url": "https://tuoitre.vn/bat-giam-doc-cong-ty-bat-dong-san-sai-gon-house-10026121910220152.htm",
+      "source": "Tuoi Tre",
+      "is_drone": false,
+      "title_zh": "Bắt Giám đốc Công ty bất động sản Sài Gòn House"
+    },
+    {
+      "title": "Công an TP.HCM đề nghị Tổng giám đốc Công ty TNHH Nghệ sĩ Quyền Linh lên làm việc",
+      "url": "https://tuoitre.vn/cong-an-tphcm-de-nghi-tong-giam-doc-cong-ty-tnhh-nghe-si-quyen-linh-len-lam-viec-100261219093508178.htm",
+      "source": "Tuoi Tre",
+      "is_drone": false,
+      "title_zh": "Công an TP.HCM đề nghị Tổng giám đốc Công ty TNHH Nghệ sĩ Quyền Linh lên làm việc"
+    },
+    {
+      "title": "Hơn 70% người nộp thuế phải xin xác nhận hải quan dù không xuất nhập khẩu",
+      "url": "https://tuoitre.vn/hon-70-nguoi-nop-thue-phai-xin-xac-nhan-hai-quan-du-khong-xuat-nhap-khau-100261219113522069.htm",
+      "source": "Tuoi Tre",
+      "is_drone": false,
+      "title_zh": "Hơn 70% người nộp thuế phải xin xác nhận hải quan dù không xuất nhập khẩu"
+    },
+    {
+      "title": "Cháy chợ ở Cần Thơ: Tìm thấy 2 thi thể trong gia đình có 5 người",
+      "url": "https://tuoitre.vn/chay-cho-o-can-tho-tim-thay-2-thi-the-trong-gia-dinh-co-5-nguoi-100261219104404606.htm",
+      "source": "Tuoi Tre",
+      "is_drone": false,
+      "title_zh": "Cháy chợ ở Cần Thơ: Tìm thấy 2 thi thể trong gia đình có 5 người"
+    },
+    {
+      "title": "Tinh thần Toàn quốc kháng chiến và bài học ‘Dân là gốc’",
+      "url": "https://tuoitre.vn/tinh-than-toan-quoc-khang-chien-va-bai-hoc-dan-la-goc-100261219111042401.htm",
+      "source": "Tuoi Tre",
+      "is_drone": false,
+      "title_zh": "Tinh thần Toàn quốc kháng chiến và bài học ‘Dân là gốc’"
+    },
+    {
+      "title": "Nghỉ Tết 2027: Phụ huynh TP.HCM đề xuất học online 3 ngày sau Tết",
+      "url": "https://tuoitre.vn/nghi-tet-2027-phu-huynh-tphcm-de-xuat-hoc-online-3-ngay-sau-tet-100261219120512012.htm",
+      "source": "Tuoi Tre",
+      "is_drone": false,
+      "title_zh": "Nghỉ Tết 2027: Phụ huynh TP.HCM đề xuất học online 3 ngày sau Tết"
+    },
+    {
+      "title": "Tiễn đưa Hậu Hoàng về nơi an nghỉ cuối cùng",
+      "url": "https://tuoitre.vn/tien-dua-hau-hoang-ve-noi-an-nghi-cuoi-cung-100261219115735079.htm",
+      "source": "Tuoi Tre",
+      "is_drone": false,
+      "title_zh": "Tiễn đưa Hậu Hoàng về nơi an nghỉ cuối cùng"
+    },
+    {
+      "title": "Bà Hồng Loan, Hồng Nhung, Hồng Phượng đóng án phí bao nhiêu để nhận di sản 42 tỉ của cố nghệ sĩ Vũ Linh?",
+      "url": "https://tuoitre.vn/ba-hong-loan-hong-nhung-hong-phuong-dong-an-phi-bao-nhieu-de-nhan-di-san-42-ti-cua-co-nghe-si-vu-linh-100261219091353877.htm",
+      "source": "Tuoi Tre",
+      "is_drone": false,
+      "title_zh": "Bà Hồng Loan, Hồng Nhung, Hồng Phượng đóng án phí bao nhiêu để nhận di sản 42 tỉ của cố nghệ sĩ Vũ Linh?"
+    },
+    {
+      "title": "Thời sự",
+      "url": "https://tuoitre.vn/thoi-su.htm",
+      "source": "Tuoi Tre",
+      "is_drone": false,
+      "title_zh": "Thời sự"
+    },
+    {
+      "title": "Giáo dục",
+      "url": "https://tuoitre.vn/giao-duc.htm",
+      "source": "Tuoi Tre",
+      "is_drone": false,
+      "title_zh": "Giáo dục"
+    },
+    {
+      "title": "Văn hóa",
+      "url": "https://tuoitre.vn/van-hoa.htm",
+      "source": "Tuoi Tre",
+      "is_drone": false,
+      "title_zh": "Văn hóa"
+    },
+    {
+      "title": "Pháp luật",
+      "url": "https://tuoitre.vn/phap-luat.htm",
+      "source": "Tuoi Tre",
+      "is_drone": false,
+      "title_zh": "Pháp luật"
+    },
+    {
+      "title": "Nhiều chặng bay Tết 2027 sớm bán hết vé hai chiều",
+      "url": "https://vtv.vn/nhieu-chang-bay-tet-2027-som-ban-het-ve-hai-chieu-10026121712111025.htm",
+      "source": "VTV Kinh Te",
+      "is_drone": false,
+      "title_zh": "Nhiều chặng bay Tết 2027 sớm bán hết vé hai chiều"
+    },
+    {
+      "title": "Đề xuất tăng giám sát các gói thầu bất thường",
+      "url": "https://vtv.vn/de-xuat-tang-giam-sat-cac-goi-thau-bat-thuong-100261218153624832.htm",
+      "source": "VTV Kinh Te",
+      "is_drone": false,
+      "title_zh": "Đề xuất tăng giám sát các gói thầu bất thường"
+    },
+    {
+      "title": "Lãi suất tại Nhật Bản lên cao nhất 31 năm",
+      "url": "https://vtv.vn/lai-suat-tai-nhat-ban-len-cao-nhat-31-nam-100261218153940349.htm",
+      "source": "VTV Kinh Te",
+      "is_drone": false,
+      "title_zh": "Lãi suất tại Nhật Bản lên cao nhất 31 năm"
+    },
+    {
+      "title": "Doanh nghiệp cần rà soát hồ sơ khi thực hiện hải quan số",
+      "url": "https://vtv.vn/doanh-nghiep-can-ra-soat-ho-so-khi-thuc-hien-hai-quan-so-100261217225517138.htm",
+      "source": "VTV Kinh Te",
+      "is_drone": false,
+      "title_zh": "Doanh nghiệp cần rà soát hồ sơ khi thực hiện hải quan số"
+    },
+    {
+      "title": "Đề xuất nâng trần cho vay tiêu dùng lên 400 triệu đồng",
+      "url": "https://vtv.vn/de-xuat-nang-tran-cho-vay-tieu-dung-len-400-trieu-dong-100261219071238974.htm",
+      "source": "VTV Kinh Te",
+      "is_drone": false,
+      "title_zh": "Đề xuất nâng trần cho vay tiêu dùng lên 400 triệu đồng"
+    },
+    {
+      "title": "Dữ liệu giá trên hệ thống đấu thầu sẽ được tra cứu bằng tài khoản",
+      "url": "https://vtv.vn/du-lieu-gia-tren-he-thong-dau-thau-se-duoc-tra-cuu-bang-tai-khoan-100261218171856017.htm",
+      "source": "VTV Kinh Te",
+      "is_drone": false,
+      "title_zh": "Dữ liệu giá trên hệ thống đấu thầu sẽ được tra cứu bằng tài khoản"
+    },
+    {
+      "title": "Bộ Xây dựng nói về đề xuất lùi mốc khai thác Sân bay Long Thành sang năm 2027",
+      "url": "https://vtv.vn/bo-xay-dung-noi-ve-de-xuat-lui-moc-khai-thac-san-bay-long-thanh-sang-nam-2027-100261218205307708.htm",
+      "source": "VTV Kinh Te",
+      "is_drone": false,
+      "title_zh": "Bộ Xây dựng nói về đề xuất lùi mốc khai thác Sân bay Long Thành sang năm 2027"
+    },
+    {
+      "title": "Sức mua ô tô sụt giảm cận Tết",
+      "url": "https://vtv.vn/suc-mua-o-to-sut-giam-can-tet-100261218205131135.htm",
+      "source": "VTV Kinh Te",
+      "is_drone": false,
+      "title_zh": "Sức mua ô tô sụt giảm cận Tết"
+    },
+    {
+      "title": "Tiếp sức doanh nghiệp giúp ngân sách thu vượt dự toán",
+      "url": "https://vtv.vn/tiep-suc-doanh-nghiep-giup-ngan-sach-thu-vuot-du-toan-100261218205008243.htm",
+      "source": "VTV Kinh Te",
+      "is_drone": false,
+      "title_zh": "Tiếp sức doanh nghiệp giúp ngân sách thu vượt dự toán"
+    },
+    {
+      "title": "Cần giải ngân hơn 126.000 tỷ đồng đầu tư công 2 tuần cuối năm",
+      "url": "https://vtv.vn/can-giai-ngan-hon-126000-ty-dong-dau-tu-cong-2-tuan-cuoi-nam-10026121820423753.htm",
+      "source": "VTV Kinh Te",
+      "is_drone": false,
+      "title_zh": "Cần giải ngân hơn 126.000 tỷ đồng đầu tư công 2 tuần cuối năm"
+    },
+    {
+      "title": "Gỡ vướng thủ tục, rõ trách nhiệm về thuế với doanh nghiệp chờ giải thể",
+      "url": "https://vtv.vn/go-vuong-thu-tuc-ro-trach-nhiem-ve-thue-voi-doanh-nghiep-cho-giai-the-100261218203046976.htm",
+      "source": "VTV Kinh Te",
+      "is_drone": false,
+      "title_zh": "Gỡ vướng thủ tục, rõ trách nhiệm về thuế với doanh nghiệp chờ giải thể"
+    },
+    {
+      "title": "Nhiều địa phương hỗ trợ hộ gia đình lắp điện mặt trời mái nhà",
+      "url": "https://vtv.vn/nhieu-dia-phuong-ho-tro-ho-gia-dinh-lap-dien-mat-troi-mai-nha-1002612182033191.htm",
+      "source": "VTV Kinh Te",
+      "is_drone": false,
+      "title_zh": "Nhiều địa phương hỗ trợ hộ gia đình lắp điện mặt trời mái nhà"
+    },
+    {
+      "title": "Sức ép năng lượng chi phối loạt quyết định lãi suất cuối năm",
+      "url": "https://vtv.vn/suc-ep-nang-luong-chi-phoi-loat-quyet-dinh-lai-suat-cuoi-nam-100261218142945668.htm",
+      "source": "VTV Kinh Te",
+      "is_drone": false,
+      "title_zh": "Sức ép năng lượng chi phối loạt quyết định lãi suất cuối năm"
+    },
+    {
+      "title": "Cầu đi bộ qua sông Sài Gòn do Nutifood tài trợ chiến thắng hạng mục “Dự án cộng đồng truyền cảm hứng của năm”",
+      "url": "https://vtv.vn/cau-di-bo-qua-song-sai-gon-do-nutifood-tai-tro-chien-thang-hang-muc-du-an-cong-dong-truyen-cam-hung-cua-nam-100261218224016802.htm",
+      "source": "VTV Kinh Te",
+      "is_drone": false,
+      "title_zh": "Cầu đi bộ qua sông Sài Gòn do Nutifood tài trợ chiến thắng hạng mục “Dự án cộng đồng truyền cảm hứng của năm”"
+    },
+    {
+      "title": "Tập đoàn Onsen Fuji và Tập đoàn Chimcomplex hợp tác phát triển Khu công nghiệp Việt Nam - Romania (VRIP)",
+      "url": "https://vtv.vn/tap-doan-onsen-fuji-va-tap-doan-chimcomplex-hop-tac-phat-trien-khu-cong-nghiep-viet-nam-romania-vrip-100261218163620687.htm",
+      "source": "VTV Kinh Te",
+      "is_drone": false,
+      "title_zh": "Tập đoàn Onsen Fuji và Tập đoàn Chimcomplex hợp tác phát triển Khu công nghiệp Việt Nam - Romania (VRIP)"
+    },
+    {
+      "title": "Dừa Vĩnh Long tăng tốc về đích tỷ đô",
+      "url": "https://vtv.vn/dua-vinh-long-tang-toc-ve-dich-ty-do-100261218210710988.htm",
+      "source": "VTV Kinh Te",
+      "is_drone": false,
+      "title_zh": "Dừa Vĩnh Long tăng tốc về đích tỷ đô"
+    },
+    {
+      "title": "Xuất nhập khẩu vượt 1.100 tỷ USD, Việt Nam củng cố vị thế thương mại",
+      "url": "https://vtv.vn/xuat-nhap-khau-vuot-1100-ty-usd-viet-nam-cung-co-vi-the-thuong-mai-100261218153030418.htm",
+      "source": "VTV Kinh Te",
+      "is_drone": false,
+      "title_zh": "Xuất nhập khẩu vượt 1.100 tỷ USD, Việt Nam củng cố vị thế thương mại"
+    },
+    {
+      "title": "Người dùng ví điện tử ở nước ngoài, xác minh sinh trắc học thế nào?",
+      "url": "https://vtv.vn/nguoi-dung-vi-dien-tu-o-nuoc-ngoai-xac-minh-sinh-trac-hoc-the-nao-100261218152805865.htm",
+      "source": "VTV Kinh Te",
+      "is_drone": false,
+      "title_zh": "Người dùng ví điện tử ở nước ngoài, xác minh sinh trắc học thế nào?"
+    },
+    {
+      "title": "Thương mại Việt Nam - Malaysia đạt hơn 22 tỷ USD",
+      "url": "https://vtv.vn/thuong-mai-viet-nam-malaysia-dat-hon-22-ty-usd-100261218155353254.htm",
+      "source": "VTV Kinh Te",
+      "is_drone": false,
+      "title_zh": "Thương mại Việt Nam - Malaysia đạt hơn 22 tỷ USD"
+    },
+    {
+      "title": "Quốc hội Mỹ thông qua dự luật cấm ô tô Trung Quốc",
+      "url": "https://vtv.vn/quoc-hoi-my-thong-qua-du-luat-cam-o-to-trung-quoc-100261218154657445.htm",
+      "source": "VTV Kinh Te",
+      "is_drone": false,
+      "title_zh": "Quốc hội Mỹ thông qua dự luật cấm ô tô Trung Quốc"
+    },
+    {
+      "title": "Thời sự",
+      "url": "https://thanhnien.vn/thoi-su.htm",
+      "source": "Thanh Nien",
+      "is_drone": false,
+      "title_zh": "Thời sự"
+    },
+    {
+      "title": "Trần Quốc Hương - Người chỉ huy tình báo lỗi lạc: Mưu lược mà không thấy mưu lược",
+      "url": "https://thanhnien.vn/tran-quoc-huong-nguoi-chi-huy-tinh-bao-loi-lac-muu-luoc-ma-khong-thay-muu-luoc-185261218172525142.htm",
+      "source": "Thanh Nien",
+      "is_drone": false,
+      "title_zh": "Trần Quốc Hương - Người chỉ huy tình báo lỗi lạc: Mưu lược mà không thấy mưu lược"
+    },
+    {
+      "title": "Pháp luật",
+      "url": "https://thanhnien.vn/thoi-su/phap-luat.htm",
+      "source": "Thanh Nien",
+      "is_drone": false,
+      "title_zh": "Pháp luật"
+    },
+    {
+      "title": "Dân sinh",
+      "url": "https://thanhnien.vn/thoi-su/dan-sinh.htm",
+      "source": "Thanh Nien",
+      "is_drone": false,
+      "title_zh": "Dân sinh"
+    },
+    {
+      "title": "Lao động - Việc làm",
+      "url": "https://thanhnien.vn/thoi-su/lao-dong-viec-lam.htm",
+      "source": "Thanh Nien",
+      "is_drone": false,
+      "title_zh": "Lao động - Việc làm"
+    },
+    {
+      "title": "Quyền được biết",
+      "url": "https://thanhnien.vn/thoi-su/quyen-duoc-biet.htm",
+      "source": "Thanh Nien",
+      "is_drone": false,
+      "title_zh": "Quyền được biết"
+    },
+    {
+      "title": "Phóng sự / Điều tra",
+      "url": "https://thanhnien.vn/thoi-su/phong-su--dieu-tra.htm",
+      "source": "Thanh Nien",
+      "is_drone": false,
+      "title_zh": "Phóng sự / Điều tra"
+    },
+    {
+      "title": "Quốc phòng",
+      "url": "https://thanhnien.vn/thoi-su/quoc-phong.htm",
+      "source": "Thanh Nien",
+      "is_drone": false,
+      "title_zh": "Quốc phòng"
+    },
+    {
+      "title": "Chống tin giả",
+      "url": "https://thanhnien.vn/thoi-su/chong-tin-gia.htm",
+      "source": "Thanh Nien",
+      "is_drone": false,
+      "title_zh": "Chống tin giả"
+    },
+    {
+      "title": "Thành tựu y khoa",
+      "url": "https://thanhnien.vn/thoi-su/thanh-tuu-y-khoa.htm",
+      "source": "Thanh Nien",
+      "is_drone": false,
+      "title_zh": "Thành tựu y khoa"
+    },
+    {
+      "title": "Lòng yêu nước mãi là bản chất của người Việt Nam",
+      "url": "https://thanhnien.vn/long-yeu-nuoc-mai-la-ban-chat-cua-nguoi-viet-nam-185261218154905226.htm",
+      "source": "Thanh Nien",
+      "is_drone": false,
+      "title_zh": "Lòng yêu nước mãi là bản chất của người Việt Nam"
+    },
+    {
+      "title": "Công an TP.HCM kiểm tra an toàn gas tận bếp nhà dân",
+      "url": "https://thanhnien.vn/cong-an-tphcm-kiem-tra-an-toan-gas-tan-bep-nha-dan-185261219113040785.htm",
+      "source": "Thanh Nien",
+      "is_drone": false,
+      "title_zh": "Công an TP.HCM kiểm tra an toàn gas tận bếp nhà dân"
+    },
+    {
+      "title": "3 anh em ruột cầm đầu đường dây lừa hàng nghìn người, chiếm đoạt hàng trăm tỉ",
+      "url": "https://thanhnien.vn/3-anh-em-ruot-cam-dau-duong-day-lua-hang-nghin-nguoi-chiem-doat-hang-tram-ti-185261219114740038.htm",
+      "source": "Thanh Nien",
+      "is_drone": false,
+      "title_zh": "3 anh em ruột cầm đầu đường dây lừa hàng nghìn người, chiếm đoạt hàng trăm tỉ"
+    },
+    {
+      "title": "Sinh viên muốn bay thử UAV nghiên cứu trong vùng cấm cần chuẩn bị gì?",
+      "url": "https://thanhnien.vn/sinh-vien-muon-bay-thu-uav-nghien-cuu-trong-vung-cam-can-chuan-bi-gi-185261219112413497.htm",
+      "source": "Thanh Nien",
+      "is_drone": true,
+      "title_zh": "Sinh viên muốn bay thử UAV nghiên cứu trong vùng cấm cần chuẩn bị gì?"
+    },
+    {
+      "title": "Thanh Hóa: Chiến sĩ thi đua cơ sở bị địa phương giảm tiền thưởng",
+      "url": "https://thanhnien.vn/thanh-hoa-chien-si-thi-dua-co-so-bi-dia-phuong-giam-tien-thuong-185261219112259487.htm",
+      "source": "Thanh Nien",
+      "is_drone": false,
+      "title_zh": "Thanh Hóa: Chiến sĩ thi đua cơ sở bị địa phương giảm tiền thưởng"
+    },
+    {
+      "title": "Khởi công đồng loạt 23 công trình của lực lượng Công an tỉnh Khánh Hòa",
+      "url": "https://thanhnien.vn/khoi-cong-dong-loat-23-cong-trinh-cua-luc-luong-cong-an-tinh-khanh-hoa-185261219101724047.htm",
+      "source": "Thanh Nien",
+      "is_drone": false,
+      "title_zh": "Khởi công đồng loạt 23 công trình của lực lượng Công an tỉnh Khánh Hòa"
+    },
+    {
+      "title": "Khởi tố hàng loạt lãnh đạo doanh nghiệp xây dựng ở Sơn La",
+      "url": "https://thanhnien.vn/khoi-to-hang-loat-lanh-dao-doanh-nghiep-xay-dung-o-son-la-185261219105230003.htm",
+      "source": "Thanh Nien",
+      "is_drone": false,
+      "title_zh": "Khởi tố hàng loạt lãnh đạo doanh nghiệp xây dựng ở Sơn La"
+    },
+    {
+      "title": "Bà chủ Bất động sản Nhật Nam: 'Nếu lừa đảo từ đầu, có mấy nghìn tỉ đã trốn lâu rồi'",
+      "url": "https://thanhnien.vn/ba-chu-bat-dong-san-nhat-nam-neu-lua-dao-tu-dau-co-may-nghin-ti-da-tron-lau-roi-185261219104007319.htm",
+      "source": "Thanh Nien",
+      "is_drone": false,
+      "title_zh": "Bà chủ Bất động sản Nhật Nam: 'Nếu lừa đảo từ đầu, có mấy nghìn tỉ đã trốn lâu rồi'"
+    },
+    {
+      "title": "Huế lại tính di dời biệt thự Pháp trên 'đất vàng': 'Thần đèn' báo giá 2,8 tỉ",
+      "url": "https://thanhnien.vn/hue-lai-tinh-di-doi-biet-thu-phap-tren-dat-vang-than-den-bao-gia-28-ti-185261219100703172.htm",
+      "source": "Thanh Nien",
+      "is_drone": false,
+      "title_zh": "Huế lại tính di dời biệt thự Pháp trên 'đất vàng': 'Thần đèn' báo giá 2,8 tỉ"
+    },
+    {
+      "title": "Cà Mau chỉ đạo mới về vụ phòng bí thư đảng ủy công ty bị đột nhập",
+      "url": "https://thanhnien.vn/ca-mau-yeu-cau-xac-minh-nghi-van-trao-o-cung-tai-cong-ty-moi-truong-185261218173208016.htm",
+      "source": "Thanh Nien",
+      "is_drone": false,
+      "title_zh": "Cà Mau chỉ đạo mới về vụ phòng bí thư đảng ủy công ty bị đột nhập"
+    }
+  ],
+  "agriculture": [
+    {
+      "title": "Bón phân theo nhu cầu cây trồng, phục hồi sức khỏe đất",
+      "url": "https://nongnghiephuuco.vn/bon-phan-theo-nhu-cau-cay-trong-phuc-hoi-suc-khoe-dat-19196.html",
+      "source": "NN Huu Co",
+      "is_drone": false,
+      "title_zh": "Bón phân theo nhu cầu cây trồng, phục hồi sức khỏe đất"
+    },
+    {
+      "title": "Nông nghiệp Việt Nam năm 2026: Từ tăng trưởng sản lượng đến tăng trưởng giá trị",
+      "url": "https://nongnghiephuuco.vn/nong-nghiep-viet-nam-nam-2026-tu-tang-truong-san-luong-den-tang-truong-gia-tri-19200.html",
+      "source": "NN Huu Co",
+      "is_drone": false,
+      "title_zh": "Nông nghiệp Việt Nam năm 2026: Từ tăng trưởng sản lượng đến tăng trưởng giá trị"
+    },
+    {
+      "title": "HTX, doanh nghiệp và người bán hàng: Liên kết để cùng tạo giá trị",
+      "url": "https://nongnghiephuuco.vn/htx-doanh-nghiep-va-nguoi-ban-hang-lien-ket-de-cung-tao-gia-tri-19159.html",
+      "source": "NN Huu Co",
+      "is_drone": false,
+      "title_zh": "HTX, doanh nghiệp và người bán hàng: Liên kết để cùng tạo giá trị"
+    },
+    {
+      "title": "Nông nghiệp hữu cơ: Khi tri thức bản địa gặp khoa học hiện đại",
+      "url": "https://nongnghiephuuco.vn/nong-nghiep-huu-co-khi-tri-thuc-ban-dia-gap-khoa-hoc-hien-dai-19177.html",
+      "source": "NN Huu Co",
+      "is_drone": false,
+      "title_zh": "Nông nghiệp hữu cơ: Khi tri thức bản địa gặp khoa học hiện đại"
+    },
+    {
+      "title": "SỰ KIỆN",
+      "url": "https://nongnghiephuuco.vn/su-kien",
+      "source": "NN Huu Co",
+      "is_drone": false,
+      "title_zh": "SỰ KIỆN"
+    },
+    {
+      "title": "Video",
+      "url": "https://nongnghiephuuco.vn/multimedia/video",
+      "source": "NN Huu Co",
+      "is_drone": false,
+      "title_zh": "Video"
+    },
+    {
+      "title": "TẠP CHÍ IN",
+      "url": "https://nongnghiephuuco.vn/tap-chi-in",
+      "source": "NN Huu Co",
+      "is_drone": false,
+      "title_zh": "TẠP CHÍ IN"
+    },
+    {
+      "title": "ĐỀ ÁN 885",
+      "url": "https://nongnghiephuuco.vn/de-an-885",
+      "source": "NN Huu Co",
+      "is_drone": false,
+      "title_zh": "ĐỀ ÁN 885"
+    },
+    {
+      "title": "NÔNG NGHIỆP XANH",
+      "url": "https://nongnghiephuuco.vn/nong-nghiep-xanh",
+      "source": "NN Huu Co",
+      "is_drone": false,
+      "title_zh": "NÔNG NGHIỆP XANH"
+    },
+    {
+      "title": "KHOA HỌC CÔNG NGHỆ",
+      "url": "https://nongnghiephuuco.vn/khoa-hoc-cong-nghe",
+      "source": "NN Huu Co",
+      "is_drone": false,
+      "title_zh": "KHOA HỌC CÔNG NGHỆ"
+    },
+    {
+      "title": "MULTIMEDIA",
+      "url": "https://nongnghiephuuco.vn/multimedia",
+      "source": "NN Huu Co",
+      "is_drone": false,
+      "title_zh": "MULTIMEDIA"
+    },
+    {
+      "title": "HỮU CƠ VÀ ĐỜI SỐNG",
+      "url": "https://nongnghiephuuco.vn/huu-co-va-doi-song",
+      "source": "NN Huu Co",
+      "is_drone": false,
+      "title_zh": "HỮU CƠ VÀ ĐỜI SỐNG"
+    },
+    {
+      "title": "KINH TẾ NÔNG NGHIỆP",
+      "url": "https://nongnghiephuuco.vn/kinh-te-nong-nghiep",
+      "source": "NN Huu Co",
+      "is_drone": false,
+      "title_zh": "KINH TẾ NÔNG NGHIỆP"
+    },
+    {
+      "title": "MÔI TRƯỜNG XANH",
+      "url": "https://nongnghiephuuco.vn/moi-truong-xanh",
+      "source": "NN Huu Co",
+      "is_drone": false,
+      "title_zh": "MÔI TRƯỜNG XANH"
+    },
+    {
+      "title": "HỮU CƠ VỚI BẠN ĐỌC",
+      "url": "https://nongnghiephuuco.vn/huu-co-voi-ban-doc",
+      "source": "NN Huu Co",
+      "is_drone": false,
+      "title_zh": "HỮU CƠ VỚI BẠN ĐỌC"
+    },
+    {
+      "title": "DOANH NGHIỆP - DOANH NHÂN",
+      "url": "https://nongnghiephuuco.vn/doanh-nghiep-doanh-nhan",
+      "source": "NN Huu Co",
+      "is_drone": false,
+      "title_zh": "DOANH NGHIỆP - DOANH NHÂN"
+    },
+    {
+      "title": "Lãnh đạo tỉnh Đắk Lắk thăm, tặng quà Mẹ Việt Nam anh hùng Nguyễn Thị Xuân",
+      "url": "https://nongnghiephuuco.vn/lanh-dao-tinh-dak-lak-tham-tang-qua-me-viet-nam-anh-hung-nguyen-thi-xuan-19194.html",
+      "source": "NN Huu Co",
+      "is_drone": false,
+      "title_zh": "Lãnh đạo tỉnh Đắk Lắk thăm, tặng quà Mẹ Việt Nam anh hùng Nguyễn Thị Xuân"
+    },
+    {
+      "title": "Phường Thuận An thăm, chúc mừng Giáo xứ Cự Lại nhân dịp Giáng sinh 2026",
+      "url": "https://nongnghiephuuco.vn/phuong-thuan-an-tham-chuc-mung-giao-xu-cu-lai-nhan-dip-giang-sinh-2026-19183.html",
+      "source": "NN Huu Co",
+      "is_drone": false,
+      "title_zh": "Phường Thuận An thăm, chúc mừng Giáo xứ Cự Lại nhân dịp Giáng sinh 2026"
+    },
+    {
+      "title": "Bình Minh: Gắn xây dựng Đảng với phát triển kinh tế, chuyển đổi số",
+      "url": "https://nongnghiephuuco.vn/binh-minh-gan-xay-dung-dang-voi-phat-trien-kinh-te-chuyen-doi-so-19187.html",
+      "source": "NN Huu Co",
+      "is_drone": false,
+      "title_zh": "Bình Minh: Gắn xây dựng Đảng với phát triển kinh tế, chuyển đổi số"
+    },
+    {
+      "title": "Xuất khẩu nông, lâm, thủy sản năm 2026 ước đạt 75 tỷ USD",
+      "url": "https://nongnghiephuuco.vn/xuat-khau-nong-lam-thuy-san-nam-2026-uoc-dat-75-ty-usd-19184.html",
+      "source": "NN Huu Co",
+      "is_drone": false,
+      "title_zh": "Xuất khẩu nông, lâm, thủy sản năm 2026 ước đạt 75 tỷ USD"
+    },
+    {
+      "title": "Hai em gái bà Ba Huân mang theo gì khi rời doanh nghiệp gia đình?",
+      "url": "https://nongthonviet.vn/hai-em-gai-ba-ba-huan-mang-theo-gi-khi-roi-doanh-nghiep-gia-dinh-46984.html",
+      "source": "Nong Thon Viet",
+      "is_drone": false,
+      "title_zh": "Hai em gái bà Ba Huân mang theo gì khi rời doanh nghiệp gia đình?"
+    },
+    {
+      "title": "Hợp tác xã 1,5 tuổi có 4 sản phẩm cà phê đạt OCOP",
+      "url": "https://nongthonviet.vn/hop-tac-xa-1-5-tuoi-co-4-san-pham-ca-phe-dat-ocop-46982.html",
+      "source": "Nong Thon Viet",
+      "is_drone": false,
+      "title_zh": "Hợp tác xã 1,5 tuổi có 4 sản phẩm cà phê đạt OCOP"
+    },
+    {
+      "title": "Phát triển thị trường cho sản phẩm OCOP | Bài 2: Cách nào để sản phẩm OCOP vào siêu thị?",
+      "url": "https://nongthonviet.vn/phat-trien-thi-truong-cho-san-pham-ocop-bai-2-cach-nao-de-san-pham-ocop-vao-sieu-thi-46983.html",
+      "source": "Nong Thon Viet",
+      "is_drone": false,
+      "title_zh": "Phát triển thị trường cho sản phẩm OCOP | Bài 2: Cách nào để sản phẩm OCOP vào siêu thị?"
+    },
+    {
+      "title": "Thời tiết hôm nay",
+      "url": "https://nongthonviet.vn/thoi-tiet",
+      "source": "Nong Thon Viet",
+      "is_drone": false,
+      "title_zh": "Thời tiết hôm nay"
+    },
+    {
+      "title": "Đầu tư trạm sạc xe điện, làm sao tránh cảnh mạnh ai nấy làm?",
+      "url": "https://nongthonviet.vn/dau-tu-tram-sac-xe-dien-lam-sao-tranh-canh-manh-ai-nay-lam-46979.html",
+      "source": "Nong Thon Viet",
+      "is_drone": false,
+      "title_zh": "Đầu tư trạm sạc xe điện, làm sao tránh cảnh mạnh ai nấy làm?"
+    },
+    {
+      "title": "Cỏ chết khô, nỗi lo còn lại trên những cánh đồng",
+      "url": "https://nongthonviet.vn/co-chet-kho-noi-lo-con-lai-tren-nhung-canh-dong-46977.html",
+      "source": "Nong Thon Viet",
+      "is_drone": false,
+      "title_zh": "Cỏ chết khô, nỗi lo còn lại trên những cánh đồng"
+    },
+    {
+      "title": "Lệ Thủy vững nhịp nông thôn mới sau sáp nhập",
+      "url": "https://nongthonviet.vn/le-thuy-vung-nhip-nong-thon-moi-sau-sap-nhap-46973.html",
+      "source": "Nong Thon Viet",
+      "is_drone": false,
+      "title_zh": "Lệ Thủy vững nhịp nông thôn mới sau sáp nhập"
+    },
+    {
+      "title": "Phát triển thị trường cho sản phẩm OCOP | Bài 1: Những cơ hội mở ra từ Festival OCOP",
+      "url": "https://nongthonviet.vn/phat-trien-thi-truong-cho-san-pham-ocop-bai-1-nhung-co-hoi-mo-ra-tu-festival-ocop-46972.html",
+      "source": "Nong Thon Viet",
+      "is_drone": false,
+      "title_zh": "Phát triển thị trường cho sản phẩm OCOP | Bài 1: Những cơ hội mở ra từ Festival OCOP"
+    },
+    {
+      "title": "Thêm giải pháp hỗ trợ tài xế công nghệ chuyển đổi sang xe điện",
+      "url": "https://nongthonviet.vn/them-giai-phap-ho-tro-tai-xe-cong-nghe-chuyen-doi-sang-xe-dien-46971.html",
+      "source": "Nong Thon Viet",
+      "is_drone": false,
+      "title_zh": "Thêm giải pháp hỗ trợ tài xế công nghệ chuyển đổi sang xe điện"
+    },
+    {
+      "title": "Bệnh viện xây dựng từ 38,6 triệu USD vốn ODA Hàn Quốc kỷ niệm 10 năm tiếp nhận",
+      "url": "https://nongthonviet.vn/benh-vien-xay-dung-tu-38-6-trieu-usd-von-oda-han-quoc-ky-niem-10-nam-tiep-nhan-46981.html",
+      "source": "Nong Thon Viet",
+      "is_drone": false,
+      "title_zh": "Bệnh viện xây dựng từ 38,6 triệu USD vốn ODA Hàn Quốc kỷ niệm 10 năm tiếp nhận"
+    },
+    {
+      "title": "Trình diễn giải pháp AI, cảm biến và chế biến nông sản",
+      "url": "https://nongthonviet.vn/trinh-dien-giai-phap-ai-cam-bien-va-che-bien-nong-san-46980.html",
+      "source": "Nong Thon Viet",
+      "is_drone": false,
+      "title_zh": "Trình diễn giải pháp AI, cảm biến và chế biến nông sản"
+    },
+    {
+      "title": "AI đang tiến sâu vào ngành sản xuất phim",
+      "url": "https://nongthonviet.vn/ai-dang-tien-sau-vao-nganh-san-xuat-phim-46978.html",
+      "source": "Nong Thon Viet",
+      "is_drone": false,
+      "title_zh": "AI đang tiến sâu vào ngành sản xuất phim"
+    },
+    {
+      "title": "Những cuộc gặp vun đắp giá trị an cư, định hình sức sống riêng cho đảo Vũ Yên",
+      "url": "https://nongthonviet.vn/nhung-cuoc-gap-vun-dap-gia-tri-an-cu-dinh-hinh-suc-song-rieng-cho-dao-vu-yen-46976.html",
+      "source": "Nong Thon Viet",
+      "is_drone": false,
+      "title_zh": "Những cuộc gặp vun đắp giá trị an cư, định hình sức sống riêng cho đảo Vũ Yên"
+    },
+    {
+      "title": "Acecook Việt Nam liên tiếp nhận giải thưởng uy tín",
+      "url": "https://nongthonviet.vn/acecook-viet-nam-lien-tiep-nhan-giai-thuong-uy-tin-46975.html",
+      "source": "Nong Thon Viet",
+      "is_drone": false,
+      "title_zh": "Acecook Việt Nam liên tiếp nhận giải thưởng uy tín"
+    },
+    {
+      "title": "Chủ xe kể hành trình phượt cùng VinFast VF 7: ‘Đi xa mới thấy hết cái hay’",
+      "url": "https://nongthonviet.vn/chu-xe-ke-hanh-trinh-phuot-cung-vinfast-vf-7-di-xa-moi-thay-het-cai-hay-46974.html",
+      "source": "Nong Thon Viet",
+      "is_drone": false,
+      "title_zh": "Chủ xe kể hành trình phượt cùng VinFast VF 7: ‘Đi xa mới thấy hết cái hay’"
+    },
+    {
+      "title": "Gần 300 sản phẩm, đặc sản OCOP tìm đầu ra tại MM Mega Market",
+      "url": "https://nongthonviet.vn/gan-300-san-pham-dac-san-ocop-tim-dau-ra-tai-mm-mega-market-46970.html",
+      "source": "Nong Thon Viet",
+      "is_drone": false,
+      "title_zh": "Gần 300 sản phẩm, đặc sản OCOP tìm đầu ra tại MM Mega Market"
+    },
+    {
+      "title": "Cứ 6 USD xuất khẩu toàn ngành nông nghiệp, có 1 USD từ thủy sản",
+      "url": "https://nongthonviet.vn/cu-6-usd-xuat-khau-toan-nganh-nong-nghiep-co-1-usd-tu-thuy-san-46969.html",
+      "source": "Nong Thon Viet",
+      "is_drone": false,
+      "title_zh": "Cứ 6 USD xuất khẩu toàn ngành nông nghiệp, có 1 USD từ thủy sản"
+    },
+    {
+      "title": "Bốn góc nhìn về một công quốc Monaco bé nhưng không nhỏ",
+      "url": "https://nongthonviet.vn/bon-goc-nhin-ve-mot-cong-quoc-monaco-be-nhung-khong-nho-46968.html",
+      "source": "Nong Thon Viet",
+      "is_drone": false,
+      "title_zh": "Bốn góc nhìn về một công quốc Monaco bé nhưng không nhỏ"
+    },
+    {
+      "title": "Yêu cầu chấm dứt nhân nuôi, tiêu hủy đuông dừa",
+      "url": "https://nongthonviet.vn/yeu-cau-cham-dut-nhan-nuoi-tieu-huy-duong-dua-46967.html",
+      "source": "Nong Thon Viet",
+      "is_drone": false,
+      "title_zh": "Yêu cầu chấm dứt nhân nuôi, tiêu hủy đuông dừa"
+    },
+    {
+      "title": "Từ ngày 1/2/2027, hợp tác xã được hưởng hàng loạt ưu đãi",
+      "url": "https://nongthonviet.vn/tu-ngay-1-2-2027-hop-tac-xa-duoc-huong-hang-loat-uu-dai-46966.html",
+      "source": "Nong Thon Viet",
+      "is_drone": false,
+      "title_zh": "Từ ngày 1/2/2027, hợp tác xã được hưởng hàng loạt ưu đãi"
+    }
+  ],
+  "drone_highlights": [
+    {
+      "title": "Sinh viên muốn bay thử UAV nghiên cứu trong vùng cấm cần chuẩn bị gì?",
+      "url": "https://thanhnien.vn/sinh-vien-muon-bay-thu-uav-nghien-cuu-trong-vung-cam-can-chuan-bi-gi-185261219112413497.htm",
+      "source": "Thanh Nien",
+      "is_drone": true,
+      "category": "general",
+      "title_zh": "Sinh viên muốn bay thử UAV nghiên cứu trong vùng cấm cần chuẩn bị gì?"
+    }
+  ],
+  "date_iso": "2026-12-19"
+}
